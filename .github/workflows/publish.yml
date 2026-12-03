@@ -23,6 +23,10 @@ jobs:
       - run: npm run lint
       - run: npm run assets:check
       - run: npm run build
+      - name: Publish the V04 redirect and preserve the V2 site
+        run: |
+          cp dist/index.html dist/v2.html
+          cp .github/pages/v04-redirect.html dist/index.html
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v4
         with:
