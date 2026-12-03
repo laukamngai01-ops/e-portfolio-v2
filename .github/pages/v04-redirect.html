@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kim — 作品集</title>
+  <link rel="canonical" href="https://laukamngai01-ops.github.io/kim-portfolio-v04/a24/">
+  <script>
+    const archivePath = new URLSearchParams(location.search).get('p') || '';
+    const archiveHash = location.hash.startsWith('#/project/')
+      ? location.hash
+      : archivePath.startsWith('project/') ? '#/' + archivePath : '';
+    const target = new URL(
+      archiveHash ? './v2.html' : 'https://laukamngai01-ops.github.io/kim-portfolio-v04/a24/',
+      location.href
+    );
+    target.hash = archiveHash;
+    location.replace(target.href);
+  </script>
+  <noscript><meta http-equiv="refresh" content="0; url=https://laukamngai01-ops.github.io/kim-portfolio-v04/a24/"></noscript>
+</head>
+<body>
+  <main>
+    <p><a href="https://laukamngai01-ops.github.io/kim-portfolio-v04/a24/">開啟 V04 作品集</a></p>
+    <p><a href="./v2.html">瀏覽 V2 封存版</a></p>
+  </main>
+</body>
+</html>
